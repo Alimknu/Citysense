@@ -1,0 +1,4 @@
+{
+  "inputs": ["data/air.csv", "data/noise.csv", "data/traffic.csv"],
+  "window_minutes": 5
+}

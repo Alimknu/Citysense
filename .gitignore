@@ -1,0 +1,9 @@
+/build/
+!/build/test-results/
+!/build/test-results/**
+/.vscode/
+/.idea/
+*.user
+*.log
+*.cache
+citysense_report.json
